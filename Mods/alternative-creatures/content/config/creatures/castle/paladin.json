@@ -43,13 +43,13 @@
 			},
 			"castsDestroyUndead" : {
 				"type" : "SPELLCASTER",
-				"subtype" : "destroyUndead",
+				"subtype" : "holyPunishment",
 				"val" : 3
 			},
-			//sprobować rozszerzyć na demony
+			// Holy Punishment: undead or demons
 			"destroyPower" : {
 				"type" : "SPECIFIC_SPELL_POWER",
-				"subtype" : "destroyUndead",
+				"subtype" : "holyPunishment",
 				"val" : 50
 			}
 		},
@@ -92,6 +92,8 @@
 			},
 			{
 				"bonus" : {
+					"icon" : "stackWindow/iconDamage",
+					"description" : "Damage (min/max)\nIncreases both minimum and maximum damage.",
 					"type" : "CREATURE_DAMAGE",
 					"subtype" : "creatureDamageBoth"
 				},
@@ -128,6 +130,8 @@
 			},
 			{
 				"bonus" : {
+					// TODO ICON: no verified standalone enchanted spell sprite; the optional Bonuses icons submod may supply it.
+					"description" : "Prayer\nRenews Prayer on the stack.",
 					"type" : "COMBAT_EVENT_TRIGGER",
 					"subtype" : "enchanted",
 					"addInfo" : {
@@ -149,6 +153,8 @@
 			},
 			{
 				"bonus" : {
+					// TODO ICON: no verified standalone enchanted spell sprite; the optional Bonuses icons submod may supply it.
+					"description" : "Bless\nRenews Bless on the stack.",
 					"type" : "COMBAT_EVENT_TRIGGER",
 					"subtype" : "enchanted",
 					"addInfo" : {
@@ -170,8 +176,10 @@
 			},
 			{
 				"bonus" : {
+					// TODO ICON: no verified standalone Fearless sprite; retain optional Bonus Icons fallback.
+					"description" : "Fearless\nChance of losing a turn to fear is capped at zero.",
 					"type" : "FEARFUL",
-					"valueType" : "INDEPENDENT_MIN",
+					"valueType" : "AT_MOST",
 					"val" : 0
 				},
 				"values" : [

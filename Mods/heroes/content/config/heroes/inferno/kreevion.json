@@ -3,10 +3,10 @@
 		"class" : "heretic",
 		"female" : false,
 		"images" : {
-			"specialtySmall" : "heroes/inferno/kreevion_spec-small.bmp",
-			"specialtyLarge" : "heroes/inferno/kreevion_spec-large.bmp",
-			"large" : "heroes/inferno/kreevion_portrait-large.bmp",
-			"small" : "heroes/inferno/kreevion_portrait-small.bmp"
+			"specialtySmall" : "heroes/inferno/kreevion_spec-small.png",
+			"specialtyLarge" : "heroes/inferno/kreevion_spec-large.png",
+			"large" : "heroes/inferno/kreevion_portrait-large.png",
+			"small" : "heroes/inferno/kreevion_portrait-small.png"
 		},
 		"army" : [
 			{

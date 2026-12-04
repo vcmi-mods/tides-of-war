@@ -2,7 +2,7 @@
 	"core:necropolis" : {
 		"town" : {
 			"buildingsIcons" : "town-screen/necropolis/ALTHALLNECR.DEF",
-			"hallBackground" : "town-screen/necropolis/necropolisHallBg.BMP",
+			"hallBackground" : "town-screen/necropolis/necropolisHallBg.png",
 			"hallSlots" : [
 				[
 					[

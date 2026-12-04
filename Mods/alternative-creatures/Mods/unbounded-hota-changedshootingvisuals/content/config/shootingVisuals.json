@@ -1,0 +1,38 @@
+{
+	"hota.changedshootingvisuals:hotaEnchanterArrow" : {
+		"type" : "combat",
+		"flags" : {
+			"special" : true
+		}
+	},
+	"hota.changedshootingvisuals:hotaIce" : {
+		"type" : "combat",
+		"flags" : {
+			"special" : true
+		}
+	},
+	"hota.changedshootingvisuals:hotaLightGlobe" : {
+		"type" : "combat",
+		"flags" : {
+			"special" : true
+		}
+	},
+	"hota.changedshootingvisuals:hotaLightning" : {
+		"type" : "combat",
+		"flags" : {
+			"special" : true
+		}
+	},
+	"hota.changedshootingvisuals:hotaRay" : {
+		"type" : "combat",
+		"flags" : {
+			"special" : true
+		}
+	},
+	"hota.changedshootingvisuals:hotaStorm" : {
+		"type" : "combat",
+		"flags" : {
+			"special" : true
+		}
+	}
+}

@@ -33,7 +33,7 @@
 				"type" : "SPELL_IMMUNITY",
 				"subtype" : "stoneGaze",
 				"addInfo" : 0,
-				"description" : "{Unbounded}\nImmunity for all creature spell-like abilities like Bind, Age, Poison or Death Stare"
+				"description" : "{Unbounded}\nImmune to ability-type spells from the base game and ToW."
 			},
 			"poisonImm" : {
 				"type" : "SPELL_IMMUNITY",
@@ -98,6 +98,150 @@
 			"acidBreathDamageImm" : {
 				"type" : "SPELL_IMMUNITY",
 				"subtype" : "acidBreathDamage",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_castleMoat" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:castleMoat",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_castleMoatTrigger" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:castleMoatTrigger",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_catapultShot" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:catapultShot",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_cyclopsShot" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:cyclopsShot",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_dungeonMoat" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:dungeonMoat",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_dungeonMoatTrigger" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:dungeonMoatTrigger",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_fireballAbility" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:fireballAbility",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_firstAid" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:firstAid",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_fortressMoat" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:fortressMoat",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_fortressMoatTrigger" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:fortressMoatTrigger",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_infernoMoat" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:infernoMoat",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_infernoMoatTrigger" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:infernoMoatTrigger",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_mdtRage" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "tides-of-war.alternative-creatures:mdtRage",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_mdtTrawl" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "tides-of-war.alternative-creatures:mdtTrawl",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_necropolisMoat" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:necropolisMoat",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_necropolisMoatTrigger" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:necropolisMoatTrigger",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_rampartMoat" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:rampartMoat",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_rampartMoatTrigger" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:rampartMoatTrigger",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_strongholdMoat" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:strongholdMoat",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_strongholdMoatTrigger" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:strongholdMoatTrigger",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_summonDemons" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:summonDemons",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_symbiosis" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "tides-of-war.alternative-creatures:symbiosis",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_symbiosis2" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "tides-of-war.alternative-creatures:symbiosis2",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_towerMoat" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:towerMoat",
 				"addInfo" : 0,
 				"hidden" : true
 			}
@@ -212,6 +356,8 @@
 			},
 			{
 				"bonus" : {
+					// TODO ICON: no verified standalone spell-level immunity sprite; retain optional Bonus Icons value-based fallback.
+					"description" : "Spell level immunity\nImmune to spells up to the indicated level.",
 					"type" : "LEVEL_SPELL_IMMUNITY"
 				},
 				"values" : [

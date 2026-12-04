@@ -123,6 +123,8 @@
 			//			},
 			{
 				"bonus" : {
+					// TODO ICON: no verified standalone spell-level immunity sprite; retain optional Bonus Icons value-based fallback.
+					"description" : "Spell level immunity\nImmune to spells up to the indicated level.",
 					"type" : "LEVEL_SPELL_IMMUNITY"
 				},
 				"values" : [

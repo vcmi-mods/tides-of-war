@@ -138,16 +138,16 @@
 					]
 				},
 				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
-					35,
+					8,
+					16,
+					24,
+					32,
 					40,
-					45,
-					50
+					48,
+					56,
+					64,
+					72,
+					80
 				]
 			},
 			{
@@ -159,9 +159,9 @@
 					false,
 					false,
 					false,
-					false,
-					false,
-					false,
+					true,
+					true,
+					true,
 					true,
 					true,
 					true

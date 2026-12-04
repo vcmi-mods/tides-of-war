@@ -173,16 +173,34 @@
 					"subtype" : "sorrow"
 				},
 				"values" : [
-					5,
-					10,
-					15,
-					20,
-					25,
-					30,
+					7,
+					14,
+					21,
+					28,
 					35,
-					40,
-					45,
-					50
+					42,
+					49,
+					56,
+					63,
+					70
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "SPELL_IMMUNITY",
+					"subtype" : "blind"
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
 				]
 			}
 		],

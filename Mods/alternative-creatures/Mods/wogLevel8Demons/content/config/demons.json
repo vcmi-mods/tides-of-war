@@ -1,0 +1,10 @@
+{
+	"wake-of-gods.level8units:hellBaron" : {
+		"abilities" : {
+			"towDemonMarker" : {
+				"type" : "tides-of-war.alternative-creatures:demons",
+				"val" : 1
+			}
+		}
+	}
+}

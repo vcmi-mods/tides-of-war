@@ -45,7 +45,7 @@
 					"smart" : true
 				},
 				"battleEffects" : {},
-				"description" : "{Hell Spikes}\r\n\r\nCreates infernal roots that harm targeted unit."
+				"description" : "{Hell Spikes}\r\n\r\nVisual effect of the ranged attack; deals no additional damage."
 			},
 			"none" : {},
 			"basic" : {},

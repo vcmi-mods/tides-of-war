@@ -76,6 +76,8 @@
 			},
 			{
 				"bonus" : {
+					"icon" : "stackWindow/iconDamage",
+					"description" : "Damage (min/max)\nIncreases both minimum and maximum damage.",
 					"type" : "CREATURE_DAMAGE",
 					"subtype" : "creatureDamageBoth"
 				},
@@ -134,8 +136,8 @@
 				"values" : [
 					false,
 					false,
-					false,
-					false,
+					true,
+					true,
 					true,
 					true,
 					true,
@@ -173,10 +175,27 @@
 					1,
 					1,
 					1,
-					1,
-					1,
-					1,
-					1
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "UNLIMITED_RETALIATIONS"
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
 				]
 			}
 		],

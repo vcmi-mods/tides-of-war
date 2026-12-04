@@ -32,57 +32,60 @@
 			"cast" : "spells/auraOfPower/spell-auraofpower.wav"
 		},
 		"graphics" : {
-			"iconBook" : "spells/auraOfPower/aop_iconBook.bmp",
-			"iconScroll" : "spells/auraOfPower/aop_iconScroll.bmp",
-			"iconScenarioBonus" : "spells/auraOfPower/aop_iconScenarioBonus.bmp",
+			"iconBook" : "spells/auraOfPower/aop_iconBook.png",
+			"iconScroll" : "spells/auraOfPower/aop_iconScroll.png",
+			"iconScenarioBonus" : "spells/auraOfPower/aop_iconScenarioBonus.png",
 			"iconEffect" : "spells/auraOfPower/aop_iconEffect.png"
 		},
 		"levels" : {
 			"base" : {
 				"power" : 10,
-				//				"aiValue" : 20,
 				"range" : "X",
 				"targetModifier" : {
-					"smart" : false
+					"smart" : true
 				},
 				"cost" : 12,
-				"description" : "{Aura of Power}\r\n\r\nIncreases power of all damage spells by 10% to the end of the battle.",
+				"description" : "{Aura of Power}\r\n\r\nIncreases power of all damage spells by 20% to the end of the battle.",
 				"battleEffects" : {
 					"spellsDamage" : {
-						"type" : "core:timed",
-						"cumulative" : true,
+						"type" : "tides-of-war.spells:auraOfPower",
+						"cumulative" : false,
 						"bonus" : {
 							"fireDamage" : {
 								"type" : "SPELL_DAMAGE",
 								"subtype" : "fire",
-								"val" : 10,
+								"val" : 20,
 								"valueType" : "BASE_NUMBER",
 								"propagator" : "HERO",
-								"duration" : "ONE_BATTLE"
+								"duration" : "ONE_BATTLE",
+								"stacking" : "tides-of-war.auraOfPower"
 							},
 							"airDamage" : {
 								"type" : "SPELL_DAMAGE",
 								"subtype" : "air",
-								"val" : 10,
+								"val" : 20,
 								"valueType" : "BASE_NUMBER",
 								"propagator" : "HERO",
-								"duration" : "ONE_BATTLE"
+								"duration" : "ONE_BATTLE",
+								"stacking" : "tides-of-war.auraOfPower"
 							},
 							"earthDamage" : {
 								"type" : "SPELL_DAMAGE",
 								"subtype" : "earth",
-								"val" : 10,
+								"val" : 20,
 								"valueType" : "BASE_NUMBER",
 								"propagator" : "HERO",
-								"duration" : "ONE_BATTLE"
+								"duration" : "ONE_BATTLE",
+								"stacking" : "tides-of-war.auraOfPower"
 							},
 							"waterDamage" : {
 								"type" : "SPELL_DAMAGE",
 								"subtype" : "water",
-								"val" : 10,
+								"val" : 20,
 								"valueType" : "BASE_NUMBER",
 								"propagator" : "HERO",
-								"duration" : "ONE_BATTLE"
+								"duration" : "ONE_BATTLE",
+								"stacking" : "tides-of-war.auraOfPower"
 							}
 						}
 					}
@@ -92,42 +95,42 @@
 				"cost" : 12
 			},
 			"basic" : {
-				"description" : "{Basic Aura of Power}\r\n\r\nIncreases power of all damage spells by 10% to the end of the battle."
+				"description" : "{Basic Aura of Power}\r\n\r\nIncreases power of all damage spells by 20% to the end of the battle."
 			},
 			"advanced" : {
-				"description" : "{Advanced Aura of Power}\r\n\r\nIncreases power of all damage spells by 20% to the end of the battle.",
+				"description" : "{Advanced Aura of Power}\r\n\r\nIncreases power of all damage spells by 35% to the end of the battle.",
 				"battleEffects" : {
 					"spellsDamage" : {
 						"bonus" : {
 							"fireDamage" : {
-								"val" : 20
+								"val" : 35
 							},
 							"airDamage" : {
-								"val" : 20
+								"val" : 35
 							},
 							"earthDamage" : {
-								"val" : 20
+								"val" : 35
 							},
 							"waterDamage" : {
-								"val" : 20
+								"val" : 35
 							}
 						}
 					}
 				}
 			},
 			"expert" : {
-				"description" : "{Expert Aura of Power}\r\n\r\nIncreases power of all damage spells by 30% to the end of the battle.",
+				"description" : "{Expert Aura of Power}\r\n\r\nIncreases power of all damage spells by 50% to the end of the battle.",
 				"battleEffects" : {
 					"spellsDamage" : {
 						"bonus" : {
 							"fireDamage" : {
-								"val" : 30
+								"val" : 50
 							},
 							"airDamage" : {
-								"val" : 30
+								"val" : 50
 							},
 							"earthDamage" : {
-								"val" : 30
+								"val" : 50
 							},
 							"waterDamage" : {
 								"val" : 50

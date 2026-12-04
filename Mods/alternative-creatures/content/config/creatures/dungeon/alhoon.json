@@ -29,8 +29,11 @@
 				"type" : "SPELLCASTER",
 				"subtype" : "hypnotize",
 				"val" : 1,
-				"addInfo" : 100,
-				"turns" : 3
+				"addInfo" : 100
+			},
+			"castLength" : {
+				"type" : "CREATURE_ENCHANT_POWER",
+				"val" : 3
 			},
 			"castsCount" : {
 				"type" : "CASTS",
@@ -156,8 +159,10 @@
 			},
 			{
 				"bonus" : {
+					// TODO ICON: no verified standalone Fearless sprite; retain optional Bonus Icons fallback.
+					"description" : "Fearless\nChance of losing a turn to fear is capped at zero.",
 					"type" : "FEARFUL",
-					"valueType" : "INDEPENDENT_MIN",
+					"valueType" : "AT_MOST",
 					"val" : 0
 				},
 				"values" : [

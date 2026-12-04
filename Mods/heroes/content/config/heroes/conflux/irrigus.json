@@ -3,10 +3,10 @@
 		"class" : "planeswalker",
 		"female" : false,
 		"images" : {
-			"specialtySmall" : "heroes/conflux/irrigus_spec-small.bmp",
-			"specialtyLarge" : "heroes/conflux/irrigus_spec-large.bmp",
-			"large" : "heroes/conflux/irrigus_portrait-large.bmp",
-			"small" : "heroes/conflux/irrigus_portrait-small.bmp"
+			"specialtySmall" : "heroes/conflux/irrigus_spec-small.png",
+			"specialtyLarge" : "heroes/conflux/irrigus_spec-large.png",
+			"large" : "heroes/conflux/irrigus_portrait-large.png",
+			"small" : "heroes/conflux/irrigus_portrait-small.png"
 		},
 		"army" : [
 			{

@@ -1,0 +1,18 @@
+{
+	"wake-of-gods.creatures:hellSteed" : {
+		"abilities" : {
+			"towDemonMarker" : {
+				"type" : "tides-of-war.alternative-creatures:demons",
+				"val" : 1
+			}
+		}
+	},
+	"wake-of-gods.creatures:nightmare" : {
+		"abilities" : {
+			"towDemonMarker" : {
+				"type" : "tides-of-war.alternative-creatures:demons",
+				"val" : 1
+			}
+		}
+	}
+}

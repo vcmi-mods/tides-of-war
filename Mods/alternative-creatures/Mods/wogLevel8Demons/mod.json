@@ -1,0 +1,13 @@
+{
+	"name" : "wogLevel8Demons",
+	"description" : "Holy Punishment demon markers for WoG",
+	"modType" : "Compatibility",
+	"author" : "avatar",
+	"version" : "1.0.0",
+	"depends" : [
+		"wake-of-gods.level8units"
+	],
+	"creatures" : [
+		"config/demons"
+	]
+}

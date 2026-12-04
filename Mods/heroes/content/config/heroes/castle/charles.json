@@ -3,10 +3,10 @@
 		"class" : "knight",
 		"female" : false,
 		"images" : {
-			"specialtySmall" : "heroes/castle/charles_spec-small.bmp",
-			"specialtyLarge" : "heroes/castle/charles_spec-big.bmp",
-			"large" : "heroes/castle/charles_portrait-big.bmp",
-			"small" : "heroes/castle/charles_portrait-small.bmp"
+			"specialtySmall" : "heroes/castle/charles_spec-small.png",
+			"specialtyLarge" : "heroes/castle/charles_spec-big.png",
+			"large" : "heroes/castle/charles_portrait-big.png",
+			"small" : "heroes/castle/charles_portrait-small.png"
 		},
 		"army" : [
 			{
@@ -40,11 +40,12 @@
 				"selfMorale" : {
 					"type" : "MORALE",
 					"val" : 1,
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"limiters" : [
 						{
 							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "mdtTemplar"
+							"creature" : "mdtTemplar",
+							"includeUpgrades" : true
 						}
 					]
 				}

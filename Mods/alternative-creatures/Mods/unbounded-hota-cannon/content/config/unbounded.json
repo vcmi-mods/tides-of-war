@@ -1,0 +1,12 @@
+{
+	"tides-of-war.alternative-creatures:mdtQuetzalcouatl" : {
+		"abilities" : {
+			"unbounded_hota_cannon_cannonSiegeShot" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "hota.cannon:cannonSiegeShot",
+				"addInfo" : 0,
+				"hidden" : true
+			}
+		}
+	}
+}

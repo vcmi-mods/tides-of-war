@@ -1,0 +1,14 @@
+{
+  "hero.tides-of-war.heroes.mdtIrrigus.specialty.description": "Zwiększa szybkość Trytonów i Trytonów otchłani o 1, a ich atak i obronę o 20% za każde 3 poziomów bohatera (zaokrąglając w górę).",
+  "hero.tides-of-war.heroes.mdtCollivea.specialty.description": "Zwiększa szybkość Meduz i Meduz królewskich o 1, a ich atak i obronę o 20% za każde 4 poziomów bohatera (zaokrąglając w górę).",
+  "hero.tides-of-war.heroes.mdtGaluum.specialty.description": "Zwiększa szybkość łupieżców i alhoonów o 1, a ich atak i obronę o 20% za każde 5 poziomów bohatera (zaokrąglając w górę).",
+  "hero.tides-of-war.heroes.mdtShroo.specialty.description": "Zwiększa szybkość Trollowych wiedźm i czarownic o 1, a ich atak i obronę o 20% za każde 5 poziomów bohatera (zaokrąglając w górę).",
+  "hero.tides-of-war.heroes.mdtThyroc.specialty.description": "Zwiększa szybkość Hydr i Hydr Chaosu o 1, a ich atak i obronę o 20% za każde 7 poziomów bohatera (zaokrąglając w górę). Mają również 30% szansy na rzucenie Choroby po ataku.",
+  "hero.tides-of-war.heroes.eyzeaDemoniac.specialty.description": "Zwiększa szybkość sukkubów i lilim o 1, a ich atak i obronę o 20% za każde 4 poziomów bohatera (zaokrąglając w górę).",
+  "hero.tides-of-war.heroes.yaverrDeathknight.specialty.description": "Zwiększa szybkość Wilkołaków i Okrutnych wilkołaków o 1, a ich atak i obronę o 20% za każde 4 poziomów bohatera (zaokrąglając w górę).",
+  "hero.tides-of-war.heroes.mdtEurydis.specialty.description": "Zwiększa szybkość Driad i Dębowych driad o 1, a ich atak i obronę o 20% za każde 4 poziomów bohatera (zaokrąglając w górę).",
+  "hero.tides-of-war.heroes.mdtErgon.specialty.description": "Zwiększa szybkość Łuskonośnych kwezali i Pierzastych węży o 1, a ich atak i obronę o 20% za każde 6 poziomów bohatera (zaokrąglając w górę).",
+  "hero.tides-of-war.heroes.kreevionHeretic.specialty.description": "Rzuca Szał z efektem zwiększonym o 10% za każde N poziomów bohatera, gdzie N jest poziomem jednostki docelowej.",
+  "hero.tides-of-war.heroes.mdtTartarr.specialty.description": "Rzuca Tarczę z efektem zwiększonym o 5% za każde N poziomów bohatera, gdzie N jest poziomem jednostki docelowej.",
+  "hero.tides-of-war.heroes.mdtOdetta.specialty.description": "Rzuca Precyzję z efektem zwiększonym o 10 dla jednostek poziomu 1–2, o 8 dla poziomu 3–4, o 6 dla poziomu 5–6 oraz o 4 dla poziomu 7 i wyższych."
+}

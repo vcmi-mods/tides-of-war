@@ -27,5 +27,8 @@
 	"czech" : {
 		"name" : "Zásobárny",
 		"description" : "Nové zásobárny jako je Seminárium, Hrad čarodějnice a další."
-	}
+	},
+	"translations" : [
+		"translation/english.json"
+	]
 }

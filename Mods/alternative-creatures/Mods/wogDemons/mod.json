@@ -1,0 +1,13 @@
+{
+	"name" : "wogDemons",
+	"description" : "Holy Punishment demon markers for WoG",
+	"author" : "avatar",
+	"version" : "1.0.0",
+	"modType" : "Compatibility",
+	"depends" : [
+		"wake-of-gods.creatures"
+	],
+	"creatures" : [
+		"config/demons"
+	]
+}

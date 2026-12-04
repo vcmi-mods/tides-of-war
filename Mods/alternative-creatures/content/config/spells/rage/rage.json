@@ -40,7 +40,7 @@
 				"targetModifier" : {
 					"smart" : true
 				},
-				"description" : "{Rage}\r\n\r\nIncreases attack and defese by 2 with every turn.",
+				"description" : "{Rage}\r\n\r\nIncreases attack and defense by 2 at the start of battle and each subsequent round.",
 				"cost" : 0,
 				"battleEffects" : {
 					"rageEffect" : {

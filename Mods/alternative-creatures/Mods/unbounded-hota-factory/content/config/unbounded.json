@@ -1,0 +1,78 @@
+{
+	"tides-of-war.alternative-creatures:mdtQuetzalcouatl" : {
+		"abilities" : {
+			"unbounded_hota_factory_abilityDetonation" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "hota.factory:abilityDetonation",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_hota_factory_factoryMoat" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "hota.factory:factoryMoat",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_hota_factory_factoryMoatTrigger" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "hota.factory:factoryMoatTrigger",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_hota_factory_heatStroke" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "hota.factory:heatStroke",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_hota_factory_hotaGrenade" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "hota.factory:hotaGrenade",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_hota_factory_hotaRepair" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "hota.factory:hotaRepair",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_hota_factory_meditation01" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "hota.factory:meditation01",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_hota_factory_meditation02" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "hota.factory:meditation02",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_hota_factory_sandVigour" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "hota.factory:sandVigour",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_hota_factory_sandephemeral" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "hota.factory:sandephemeral",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_hota_factory_summonLarva" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "hota.factory:summonLarva",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_hota_factory_teslaLightning" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "hota.factory:teslaLightning",
+				"addInfo" : 0,
+				"hidden" : true
+			}
+		}
+	}
+}

@@ -1,7 +1,7 @@
 {
 	"name" : "Additional bonuses icons",
 	"description" : "Additional icons for creatures abilities.",
-	"version" : "1.0.0",
+	"version" : "1.0.1",
 	"author" : "Kurek",
 	"contact" : "",
 	"modType" : "Graphical",
@@ -10,5 +10,10 @@
 		"config/neutral-creatures/dreadSkipper",
 		"config/neutral-creatures/ghost",
 		"config/neutral-creatures/mermaid"
-	]
+	],
+	"changelog" : {
+		"1.0.1" : [
+			"Stack Experience UI: short descriptions, combined damage icon and missing-icon markers. No gameplay changes."
+		]
+	}
 }

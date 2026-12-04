@@ -45,6 +45,10 @@
 				"type" : "SPELL_LIKE_ATTACK",
 				"subtype" : "mdtHateSpike",
 				"val" : 1
+			},
+			"towDemonMarker" : {
+				"type" : "tides-of-war.alternative-creatures:demons",
+				"val" : 1
 			}
 		},
 		"stackExperience" : [

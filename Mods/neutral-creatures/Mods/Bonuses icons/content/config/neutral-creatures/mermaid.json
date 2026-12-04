@@ -102,10 +102,10 @@
 					1,
 					1,
 					1,
-					1,
-					1,
-					1,
-					1
+					2,
+					2,
+					3,
+					3
 				]
 			},
 			//			{
@@ -136,6 +136,7 @@
 			},
 			{
 				"bonus" : {
+					"description" : "Fortune\nRenews Fortune on the stack.",
 					"type" : "COMBAT_EVENT_TRIGGER",
 					"subtype" : "enchanted",
 					"addInfo" : {
@@ -153,7 +154,7 @@
 					2,
 					2,
 					2,
-					2
+					3
 				]
 			},
 			{

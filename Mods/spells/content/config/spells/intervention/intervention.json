@@ -10,7 +10,7 @@
 		},
 		"targetType" : "CREATURE",
 		"level" : 5,
-		"power" : 25, //duration spellpower=turns
+		"power" : 25,
 		"defaultGainChance" : 10,
 		"gainChance" : {
 			"inferno" : 5,
@@ -41,7 +41,7 @@
 			"iconBook" : "spells/intervention/intervention_iconBook.bmp",
 			"iconScroll" : "spells/intervention/intervention_iconScroll.bmp",
 			"iconScenarioBonus" : "spells/intervention/intervention_iconScenarioBonus.bmp",
-			"iconEffect" : "spells/intervention/intervention_iconEffect.png"
+			"iconEffect" : "spells/intervention/intervention_iconEffect.bmp"
 		},
 		"levels" : {
 			"base" : {
@@ -49,16 +49,16 @@
 				"targetModifier" : {
 					"smart" : false
 				},
-				//				"aiValue" : 20, //don't know what it means
 				"cost" : 25,
-				"description" : "{Intervention}\r\n\r\nResurrects all living creatures on the battlefield. HP of resurrected units equals 25*spellpower +25.",
+				"description" : "{Intervention}\r\n\r\nTemporarily resurrects eligible living stacks on both sides and removes negative spells. Restores 25 × Spell Power + 25 HP per allied stack; enemy stacks receive 100% of that amount.",
 				"power" : 25,
 				"battleEffects" : {
 					"heal" : {
-						"type" : "core:heal",
+						"type" : "tides-of-war.spells:interventionHeal",
 						"healLevel" : "resurrect",
 						"healPower" : "oneBattle",
-						"minFullUnits" : 1
+						"minFullUnits" : 1,
+						"enemyPercent" : 100
 					},
 					"cure" : {
 						"type" : "core:dispel",
@@ -71,18 +71,87 @@
 				}
 			},
 			"none" : {
-				"cost" : 30
+				"cost" : 30,
+				"battleEffects" : {
+					"heal" : {
+						"type" : "tides-of-war.spells:interventionHeal",
+						"healLevel" : "resurrect",
+						"healPower" : "oneBattle",
+						"minFullUnits" : 1,
+						"enemyPercent" : 100
+					},
+					"cure" : {
+						"type" : "core:dispel",
+						"indirect" : true,
+						"optional" : true,
+						"dispelNegative" : true,
+						"dispelNeutral" : false,
+						"dispelPositive" : false
+					}
+				},
+				"description" : "{Intervention}\r\n\r\nTemporarily resurrects eligible living stacks on both sides and removes negative spells. Restores 25 × Spell Power + 25 HP per allied stack; enemy stacks receive 100% of that amount."
 			},
 			"basic" : {
-				"description" : "{Basic Intervention}\r\n\r\nResurrects all living creatures on the battlefield. HP of resurrected units equals 25*spellpower +25."
+				"description" : "{Basic Intervention}\r\n\r\nTemporarily resurrects eligible living stacks on both sides and removes negative spells. Restores 25 × Spell Power + 25 HP per allied stack; enemy stacks receive 90% of that amount.",
+				"battleEffects" : {
+					"heal" : {
+						"type" : "tides-of-war.spells:interventionHeal",
+						"healLevel" : "resurrect",
+						"healPower" : "oneBattle",
+						"minFullUnits" : 1,
+						"enemyPercent" : 90
+					},
+					"cure" : {
+						"type" : "core:dispel",
+						"indirect" : true,
+						"optional" : true,
+						"dispelNegative" : true,
+						"dispelNeutral" : false,
+						"dispelPositive" : false
+					}
+				}
 			},
 			"advanced" : {
-				"description" : "{Advaced Intervention}\r\n\r\nResurrects all living creatures on the battlefield. HP of resurrected units equals 25*spellpower +75.",
-				"power" : 75
+				"description" : "{Advanced Intervention}\r\n\r\nTemporarily resurrects eligible living stacks on both sides and removes negative spells. Restores 25 × Spell Power + 75 HP per allied stack; enemy stacks receive 75% of that amount.",
+				"power" : 75,
+				"battleEffects" : {
+					"heal" : {
+						"type" : "tides-of-war.spells:interventionHeal",
+						"healLevel" : "resurrect",
+						"healPower" : "oneBattle",
+						"minFullUnits" : 1,
+						"enemyPercent" : 75
+					},
+					"cure" : {
+						"type" : "core:dispel",
+						"indirect" : true,
+						"optional" : true,
+						"dispelNegative" : true,
+						"dispelNeutral" : false,
+						"dispelPositive" : false
+					}
+				}
 			},
 			"expert" : {
-				"description" : "{Expert Intervention}\r\n\r\nResurrects all living creatures on the battlefield. HP of resurrected units equals 25*spellpower +125.",
-				"power" : 125
+				"description" : "{Expert Intervention}\r\n\r\nTemporarily resurrects eligible living stacks on both sides and removes negative spells. Restores 25 × Spell Power + 125 HP per allied stack; enemy stacks receive 60% of that amount.",
+				"power" : 125,
+				"battleEffects" : {
+					"heal" : {
+						"type" : "tides-of-war.spells:interventionHeal",
+						"healLevel" : "resurrect",
+						"healPower" : "oneBattle",
+						"minFullUnits" : 1,
+						"enemyPercent" : 60
+					},
+					"cure" : {
+						"type" : "core:dispel",
+						"indirect" : true,
+						"optional" : true,
+						"dispelNegative" : true,
+						"dispelNeutral" : false,
+						"dispelPositive" : false
+					}
+				}
 			}
 		}
 	}

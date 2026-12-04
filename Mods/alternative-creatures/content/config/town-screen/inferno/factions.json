@@ -2,7 +2,7 @@
 	"core:inferno" : {
 		"town" : {
 			"buildingsIcons" : "town-screen/inferno/ALTHALLINFR.DEF",
-			"hallBackground" : "town-screen/inferno/infernoHallBg.BMP",
+			"hallBackground" : "town-screen/inferno/infernoHallBg.png",
 			"hallSlots" : [
 				[
 					[

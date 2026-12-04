@@ -2,7 +2,7 @@
 	"core:fortress" : {
 		"town" : {
 			"buildingsIcons" : "town-screen/fortress/HALLFORTALT.DEF",
-			"hallBackground" : "town-screen/fortress/fortressHallBg.BMP",
+			"hallBackground" : "town-screen/fortress/fortressHallBg.png",
 			"hallSlots" : [
 				[
 					[

@@ -1,0 +1,98 @@
+{
+	"core:imp" : {
+		"abilities" : {
+			"towDemonMarker" : {
+				"type" : "tides-of-war.alternative-creatures:demons",
+				"val" : 1
+			}
+		}
+	},
+	"core:familiar" : {
+		"abilities" : {
+			"towDemonMarker" : {
+				"type" : "tides-of-war.alternative-creatures:demons",
+				"val" : 1
+			}
+		}
+	},
+	"core:gog" : {
+		"abilities" : {
+			"towDemonMarker" : {
+				"type" : "tides-of-war.alternative-creatures:demons",
+				"val" : 1
+			}
+		}
+	},
+	"core:magog" : {
+		"abilities" : {
+			"towDemonMarker" : {
+				"type" : "tides-of-war.alternative-creatures:demons",
+				"val" : 1
+			}
+		}
+	},
+	"core:hellHound" : {
+		"abilities" : {
+			"towDemonMarker" : {
+				"type" : "tides-of-war.alternative-creatures:demons",
+				"val" : 1
+			}
+		}
+	},
+	"core:cerberus" : {
+		"abilities" : {
+			"towDemonMarker" : {
+				"type" : "tides-of-war.alternative-creatures:demons",
+				"val" : 1
+			}
+		}
+	},
+	"core:demon" : {
+		"abilities" : {
+			"towDemonMarker" : {
+				"type" : "tides-of-war.alternative-creatures:demons",
+				"val" : 1
+			}
+		}
+	},
+	"core:hornedDemon" : {
+		"abilities" : {
+			"towDemonMarker" : {
+				"type" : "tides-of-war.alternative-creatures:demons",
+				"val" : 1
+			}
+		}
+	},
+	"core:pitFiend" : {
+		"abilities" : {
+			"towDemonMarker" : {
+				"type" : "tides-of-war.alternative-creatures:demons",
+				"val" : 1
+			}
+		}
+	},
+	"core:pitLord" : {
+		"abilities" : {
+			"towDemonMarker" : {
+				"type" : "tides-of-war.alternative-creatures:demons",
+				"val" : 1
+			}
+		}
+	},
+	"core:devil" : {
+		"abilities" : {
+			"towDemonMarker" : {
+				"type" : "tides-of-war.alternative-creatures:demons",
+				"val" : 1
+			}
+		}
+	},
+	"core:archDevil" : {
+		"abilities" : {
+			"towDemonMarker" : {
+				"type" : "tides-of-war.alternative-creatures:demons",
+				"val" : 1
+			}
+		}
+	}
+}

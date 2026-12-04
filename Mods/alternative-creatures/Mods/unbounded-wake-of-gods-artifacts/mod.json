@@ -1,0 +1,13 @@
+{
+	"name" : "Unbounded – wake-of-gods.artifacts",
+	"description" : "Ability-type spell immunities for Quetzalcouatl",
+	"modType" : "Compatibility",
+	"depends" : [
+		"wake-of-gods.artifacts"
+	],
+	"creatures" : [
+		"config/unbounded.json"
+	],
+	"author" : "Tides of War compatibility contributors",
+	"version" : "1.0.71"
+}

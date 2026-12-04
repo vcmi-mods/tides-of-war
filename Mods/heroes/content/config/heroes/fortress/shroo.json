@@ -3,10 +3,10 @@
 		"class" : "witch",
 		"female" : true,
 		"images" : {
-			"specialtySmall" : "heroes/fortress/shroo_spec-small.bmp",
-			"specialtyLarge" : "heroes/fortress/shroo_spec-large.bmp",
-			"large" : "heroes/fortress/shroo_portrait-large.bmp",
-			"small" : "heroes/fortress/shroo_portrait-small.bmp"
+			"specialtySmall" : "heroes/fortress/shroo_spec-small.png",
+			"specialtyLarge" : "heroes/fortress/shroo_spec-large.png",
+			"large" : "heroes/fortress/shroo_portrait-large.png",
+			"small" : "heroes/fortress/shroo_portrait-small.png"
 		},
 		"army" : [
 			{
