@@ -18,7 +18,7 @@
 			"Added compatibility patch for HotA's Game Balance Changes",
 			"Aura of Power balance 20/35/50; friendly targeting and non-cumulative stack effects",
 			"Fix Charles and Verstan upgrade limiters; align hero specialty descriptions with engine behavior"
-		],		
+		],
 		"1.0.50" : [
 			"Update to vmci-1.8 format"
 		],

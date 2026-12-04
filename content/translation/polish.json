@@ -439,5 +439,7 @@
 	"mod.tow-main-menu.name": "ToW: Menu",
 	"mod.tow-main-menu.description": "Tides of War - alternatywna grafika menu",
 	"mod.transformationaltar.name": "ToW: Ołtarz przemienienia",
-	"mod.transformationaltar.description": "Mod dodaje obiekt pozwalający na konwersję alternatywnych jednostek na ich klasyczne odpowiedniki i odwrotnie."
+	"mod.transformationaltar.description": "Mod dodaje obiekt pozwalający na konwersję alternatywnych jednostek na ich klasyczne odpowiedniki i odwrotnie.",
+	"mod.hotagamebalance.name": "Kompatybilność balansu bohaterów HotA",
+	"mod.hotagamebalance.description": "Dostosowuje pasujące specjalizacje bohaterów Tides of War do balansu HotA."
 }
