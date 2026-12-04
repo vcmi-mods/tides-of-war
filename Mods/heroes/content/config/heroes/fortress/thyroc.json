@@ -36,14 +36,28 @@
 			}
 		],
 		"specialty" : {
-			"creature" : "hydra"
+			"creature" : "hydra",
+			"bonuses" : {
+				"disease" : {
+					"type" : "SPELL_AFTER_ATTACK",
+					"subtype" : "core:disease",
+					"val" : 30,
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "core:hydra",
+							"includeUpgrades" : true
+						}
+					]
+				}
+			}
 		},
 		"texts" : {
 			"name" : "Thyroc",
 			"biography" : "Not everyone mourned King Tralossk after his death. Thyroc's old friend from war, Prince Wystan, contributed to his promotion in Tatalian Army after taking power.",
 			"specialty" : {
 				"name" : "Hydras",
-				"description" : "Increases the speed of any Hydras or Chaos Hydras by 1 and their Attack and Defense skills by 5% for every 7 levels (rounded up).",
+				"description" : "Hydras and Chaos Hydras gain the standard creature specialty bonuses and have a 30% chance to cast Disease after attacking.",
 				"tooltip" : "Creature Bonus: Hydras"
 			}
 		}

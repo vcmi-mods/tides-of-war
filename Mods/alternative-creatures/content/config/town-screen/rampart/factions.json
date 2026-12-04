@@ -2,7 +2,7 @@
 	"core:rampart" : {
 		"town" : {
 			"buildingsIcons" : "town-screen/rampart/ALTHALLRMT.DEF",
-			"hallBackground" : "town-screen/rampart/rampartHallBg.BMP",
+			"hallBackground" : "town-screen/rampart/rampartHallBg.png",
 			"hallSlots" : [
 				[
 					[
@@ -155,7 +155,6 @@
 						]
 					]
 				},
-
 				"dwellingLvl4B" : {
 					"description" : "The Treehouse allows you to recruit Dryads.",
 					"name" : "Treehouse",

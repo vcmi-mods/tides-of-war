@@ -1,0 +1,13 @@
+{
+	"name" : "Unbounded – Changed Shooting Visuals compatibility",
+	"description" : "Classify technical shooting visuals as special combat spells, not creature abilities.",
+	"modType" : "Compatibility",
+	"depends" : [
+		"hota.changedshootingvisuals"
+	],
+	"spells" : [
+		"config/shootingVisuals.json"
+	],
+	"author" : "Tides of War compatibility contributors",
+	"version" : "1.0.71"
+}

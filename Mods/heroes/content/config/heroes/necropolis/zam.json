@@ -3,10 +3,10 @@
 		"class" : "necromancer",
 		"female" : false,
 		"images" : {
-			"specialtySmall" : "heroes/necropolis/zam_spec-small.bmp",
-			"specialtyLarge" : "heroes/necropolis/zam_spec-large.bmp",
-			"large" : "heroes/necropolis/zam_portrait-large.bmp",
-			"small" : "heroes/necropolis/zam_portrait-small.bmp"
+			"specialtySmall" : "heroes/necropolis/zam_spec-small.png",
+			"specialtyLarge" : "heroes/necropolis/zam_spec-large.png",
+			"large" : "heroes/necropolis/zam_portrait-large.png",
+			"small" : "heroes/necropolis/zam_portrait-small.png"
 		},
 		"army" : [
 			{

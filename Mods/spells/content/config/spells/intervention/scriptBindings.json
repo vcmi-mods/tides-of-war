@@ -1,0 +1,38 @@
+{
+	"interventionHeal" : {
+		"implements" : "spellEffect",
+		"script" : "spells/interventionHeal.lua",
+		"patches" : [],
+		"schema" : {
+			"properties" : {
+				"type" : {},
+				"indirect" : {},
+				"optional" : {},
+				"ignoreImmunity" : {
+					"type" : "boolean"
+				},
+				"chainLength" : {
+					"type" : "number"
+				},
+				"healLevel" : {
+					"type" : "string"
+				},
+				"healPower" : {
+					"type" : "string"
+				},
+				"minFullUnits" : {
+					"type" : "number"
+				},
+				"minValue" : {
+					"type" : "number"
+				},
+				"enemyPercent" : {
+					"type" : "integer",
+					"minimum" : 0,
+					"maximum" : 100
+				}
+			},
+			"additionalProperties" : false
+		}
+	}
+}

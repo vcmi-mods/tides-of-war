@@ -1,0 +1,21 @@
+{
+	"auraOfPower" : {
+		"implements" : "spellEffect",
+		"script" : "spells/auraOfPower.lua",
+		"patches" : [],
+		"schema" : {
+			"properties" : {
+				"type" : {},
+				"cumulative" : {
+					"type" : "boolean"
+				},
+				"bonus" : {
+					"additionalProperties" : {
+						"$ref" : "bonusInstance.json"
+					}
+				}
+			},
+			"additionalProperties" : false
+		}
+	}
+}

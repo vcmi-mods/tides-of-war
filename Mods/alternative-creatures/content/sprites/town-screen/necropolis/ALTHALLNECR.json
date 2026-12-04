@@ -3,11 +3,11 @@
 	"images" : [
 		{
 			"frame" : 47,
-			"file" : "TPNvamp3.bmp"
+			"file" : "TPNvamp3.png"
 		},
 		{
 			"frame" : 54,
-			"file" : "TPNvamp4.bmp"
+			"file" : "TPNvamp4.png"
 		}
 	]
 }

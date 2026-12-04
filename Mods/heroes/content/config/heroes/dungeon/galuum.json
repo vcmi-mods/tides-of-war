@@ -3,10 +3,10 @@
 		"class" : "warlock",
 		"female" : false,
 		"images" : {
-			"specialtySmall" : "heroes/dungeon/galuum_spec-small.bmp",
-			"specialtyLarge" : "heroes/dungeon/galuum_spec-large.bmp",
-			"large" : "heroes/dungeon/galuum_portrait-large.bmp",
-			"small" : "heroes/dungeon/galuum_portrait-small.bmp"
+			"specialtySmall" : "heroes/dungeon/galuum_spec-small.png",
+			"specialtyLarge" : "heroes/dungeon/galuum_spec-large.png",
+			"large" : "heroes/dungeon/galuum_portrait-large.png",
+			"small" : "heroes/dungeon/galuum_portrait-small.png"
 		},
 		"army" : [
 			{

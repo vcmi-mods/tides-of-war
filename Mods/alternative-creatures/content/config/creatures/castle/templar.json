@@ -86,6 +86,8 @@
 			},
 			{
 				"bonus" : {
+					"icon" : "stackWindow/iconDamage",
+					"description" : "Damage (min/max)\nIncreases both minimum and maximum damage.",
 					"type" : "CREATURE_DAMAGE",
 					"subtype" : "creatureDamageBoth"
 				},
@@ -122,6 +124,7 @@
 			},
 			{
 				"bonus" : {
+					"description" : "Prayer\nRenews Prayer on the stack.",
 					"type" : "COMBAT_EVENT_TRIGGER",
 					"subtype" : "enchanted",
 					"addInfo" : {
@@ -143,8 +146,9 @@
 			},
 			{
 				"bonus" : {
+					"description" : "Fearless\nChance of losing a turn to fear is capped at zero.",
 					"type" : "FEARFUL",
-					"valueType" : "INDEPENDENT_MIN",
+					"valueType" : "AT_MOST",
 					"val" : 0
 				},
 				"values" : [
@@ -179,8 +183,8 @@
 			}
 		],
 		"graphics" : {
-			"iconLarge" : "creatures/castle/iconsBig/templarBig.bmp",
-			"iconSmall" : "creatures/castle/iconsSmall/templarSmall.bmp",
+			"iconLarge" : "creatures/castle/iconsBig/templarBig.png",
+			"iconSmall" : "creatures/castle/iconsSmall/templarSmall.png",
 			"map" : "creatures/castle/map/CTmplrmap.def",
 			"animation" : "creatures/castle/battle/CTemplar.def",
 			"animationTime" : {

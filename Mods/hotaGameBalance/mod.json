@@ -1,0 +1,27 @@
+{
+	"name" : "HotA Hero Balance compatibility",
+	"description" : "Adapts matching Tides of War hero specialties to HotA Game Balance.",
+	"modType" : "Compatibility",
+	"version" : "1.0.0",
+	"author" : "Tides of War contributors",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"depends" : [
+		"tides-of-war.heroes",
+		"hota.gameBalance.heroes"
+	],
+	"heroes" : [
+		"config/heroes.json"
+	],
+	"polish" : {
+		"name" : "Kompatybilność balansu bohaterów HotA",
+		"description" : "Dostosowuje pasujące specjalizacje bohaterów Tides of War do balansu HotA.",
+		"translations" : [
+			"translations/polish.json"
+		]
+	},
+	"translations" : [
+		"translations/english.json"
+	]
+}

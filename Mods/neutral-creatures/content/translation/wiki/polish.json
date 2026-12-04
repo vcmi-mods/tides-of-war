@@ -1,0 +1,6 @@
+{
+  "creatures.tides-of-war.neutral-creatures.mdtGhost.description": "Niespokojne duchy mogą zwiększać liczebność podczas walki.\r\n\r\n{gold|Zdolność specjalna : Nieumarły i latający}\r\npodlega zasadom nieumarłych i lata.\r\n\r\n{gold|Zdolność specjalna : Kradzież dusz}\r\ntworzy dodatkowe duchy po kwalifikujących się zabójstwach; dodatkowe jednostki są tymczasowe.",
+  "creatures.tides-of-war.neutral-creatures.mdtDemilich.description": "Demilisze władają niszczycielską nadnaturalną mocą.\r\n\r\n{gold|Zdolność specjalna : Nieumarły i latający}\r\npodlega zasadom nieumarłych i lata.\r\n\r\n{gold|Zdolność specjalna : Zniszczenie}\r\n10% szansy na zniszczenie 50% kwalifikującego się oddziału przez zdolność zniszczenia.",
+  "creatures.tides-of-war.neutral-creatures.mdtMermaid.description": "Syreny są cennymi towarzyszkami morskich wypraw.\r\n\r\n{gold|Zdolność specjalna : Ochrona przed wirami}\r\nchroni armię bohatera przed stratami podczas przepływania przez wiry wodne.",
+  "creatures.tides-of-war.neutral-creatures.mdtDreadSkipper.description": "Nieumarli żeglarze szerzą rozpacz wśród przeciwników.\r\n\r\n{gold|Zdolność specjalna : Nieumarły}\r\npodlega zasadom nieumarłych.\r\n\r\n{gold|Zdolność specjalna : Smutek}\r\n20% szansy na rzucenie Smutku przed atakiem, działającego przez pięć rund na odpowiedni cel."
+}

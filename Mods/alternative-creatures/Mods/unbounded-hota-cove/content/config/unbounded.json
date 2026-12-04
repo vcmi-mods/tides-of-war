@@ -1,0 +1,24 @@
+{
+	"tides-of-war.alternative-creatures:mdtQuetzalcouatl" : {
+		"abilities" : {
+			"unbounded_hota_cove_accurateShot" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "hota.cove:accurateShot",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_hota_cove_coveMoat" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "hota.cove:coveMoat",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_hota_cove_coveMoatTrigger" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "hota.cove:coveMoatTrigger",
+				"addInfo" : 0,
+				"hidden" : true
+			}
+		}
+	}
+}

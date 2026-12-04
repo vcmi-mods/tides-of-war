@@ -3,10 +3,10 @@
 		"class" : "overlord",
 		"female" : true,
 		"images" : {
-			"specialtySmall" : "heroes/dungeon/collivea_spec-small.bmp",
-			"specialtyLarge" : "heroes/dungeon/collivea_spec-large.bmp",
-			"large" : "heroes/dungeon/collivea_portrait-large.bmp",
-			"small" : "heroes/dungeon/collivea_portrait-small.bmp"
+			"specialtySmall" : "heroes/dungeon/collivea_spec-small.png",
+			"specialtyLarge" : "heroes/dungeon/collivea_spec-large.png",
+			"large" : "heroes/dungeon/collivea_portrait-large.png",
+			"small" : "heroes/dungeon/collivea_portrait-small.png"
 		},
 		"army" : [
 			{

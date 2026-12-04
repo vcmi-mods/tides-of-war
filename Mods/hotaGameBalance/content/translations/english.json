@@ -1,0 +1,14 @@
+{
+	"hero.tides-of-war.heroes.eyzeaDemoniac.specialty.description" : "Increases the Speed of Succubi and Lilims by 1 and their Attack and Defense skills by 20% for every 4 levels (rounded up).",
+	"hero.tides-of-war.heroes.kreevionHeretic.specialty.description" : "Casts Frenzy with effect increased by 10% for every N hero levels, where N is the level of the targeted creature.",
+	"hero.tides-of-war.heroes.mdtCollivea.specialty.description" : "Increases the Speed of Medusas and Medusa Queens by 1 and their Attack and Defense skills by 20% for every 4 levels (rounded up).",
+	"hero.tides-of-war.heroes.mdtErgon.specialty.description" : "Increases the Speed of Couatls and Quetzalcouatls by 1 and their Attack and Defense skills by 20% for every 6 levels (rounded up).",
+	"hero.tides-of-war.heroes.mdtEurydis.specialty.description" : "Increases the Speed of Dryads and Oak Dryads by 1 and their Attack and Defense skills by 20% for every 4 levels (rounded up).",
+	"hero.tides-of-war.heroes.mdtGaluum.specialty.description" : "Increases the Speed of Illithids and Alhoons by 1 and their Attack and Defense skills by 20% for every 5 levels (rounded up).",
+	"hero.tides-of-war.heroes.mdtIrrigus.specialty.description" : "Increases the Speed of Tritons and Abyssal Tritons by 1 and their Attack and Defense skills by 20% for every 3 levels (rounded up).",
+	"hero.tides-of-war.heroes.mdtOdetta.specialty.description" : "Casts Precision with effect increased by 10 for level 1–2 creatures, by 8 for level 3–4 creatures, by 6 for level 5–6 creatures, and by 4 for level 7 and higher creatures.",
+	"hero.tides-of-war.heroes.mdtShroo.specialty.description" : "Increases the Speed of Troll Hags and Troll Witches by 1 and their Attack and Defense skills by 20% for every 5 levels (rounded up).",
+	"hero.tides-of-war.heroes.mdtTartarr.specialty.description" : "Casts Shield with effect increased by 5% for every N hero levels, where N is the level of the targeted creature.",
+	"hero.tides-of-war.heroes.mdtThyroc.specialty.description" : "Increases the Speed of Hydras and Chaos Hydras by 1 and their Attack and Defense skills by 20% for every 7 levels (rounded up). They also have a 30% chance to cast Disease after attacking.",
+	"hero.tides-of-war.heroes.yaverrDeathknight.specialty.description" : "Increases the Speed of Werewolves and Dire Werewolves by 1 and their Attack and Defense skills by 20% for every 4 levels (rounded up)."
+}

@@ -1,0 +1,24 @@
+{
+	"tides-of-war.alternative-creatures:mdtQuetzalcouatl" : {
+		"abilities" : {
+			"unbounded_wake-of-gods_artifacts_arrowtrigger" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "wake-of-gods.artifacts:arrowtrigger",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_wake-of-gods_artifacts_summonRedDragon" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "wake-of-gods.artifacts:summonRedDragon",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_wake-of-gods_artifacts_towerJammer" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "wake-of-gods.artifacts:towerJammer",
+				"addInfo" : 0,
+				"hidden" : true
+			}
+		}
+	}
+}

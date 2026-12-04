@@ -1,7 +1,7 @@
 {
 	"core:dungeon" : {
 		"town" : {
-			"hallBackground" : "town-screen/dungeon/dungeonHallBg.BMP",
+			"hallBackground" : "town-screen/dungeon/dungeonHallBg.png",
 			"buildingsIcons" : "town-screen/dungeon/AltHallDung.DEF",
 			"hallSlots" : [
 				[

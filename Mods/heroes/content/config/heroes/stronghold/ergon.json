@@ -3,10 +3,10 @@
 		"class" : "barbarian",
 		"female" : false,
 		"images" : {
-			"specialtySmall" : "heroes/stronghold/ergon_spec-small.bmp",
-			"specialtyLarge" : "heroes/stronghold/ergon_spec-large.bmp",
-			"large" : "heroes/stronghold/ergon_portrait-large.bmp",
-			"small" : "heroes/stronghold/ergon_portrait-small.bmp"
+			"specialtySmall" : "heroes/stronghold/ergon_spec-small.png",
+			"specialtyLarge" : "heroes/stronghold/ergon_spec-large.png",
+			"large" : "heroes/stronghold/ergon_portrait-large.png",
+			"small" : "heroes/stronghold/ergon_portrait-small.png"
 		},
 		"army" : [
 			{

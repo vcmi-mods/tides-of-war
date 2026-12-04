@@ -1,0 +1,56 @@
+{
+	"mdtTemplar" : {
+		"description" : "Armoured holy warriors offer an alternative to Angels.\r\n\r\n{gold|Special Ability : Destroy Undead}\r\nOne cast per battle at expert mastery; 30 damage per Templar against undead."
+	},
+	"mdtPaladin" : {
+		"description" : "Paladins support their army with holy magic.\r\n\r\n{gold|Special Ability : Prayer}\r\nCast automatically at the opening of battle at advanced mastery.\r\n\r\n{gold|Special Ability : Holy Punishment}\r\nTwo casts per battle at expert mastery; 50 damage per Paladin against undead and marked demons."
+	},
+	"mdtDryad" : {
+		"description" : "Forest spirits support Dendroids.\r\n\r\n{gold|Special Ability : Flying}\r\nIgnores intervening obstacles while moving.\r\n\r\n{gold|Special Ability : Attack reduction}\r\nReduces enemy attack by 20% when fighting this unit.\r\n\r\n{gold|Special Ability : Symbiosis}\r\nOne cast per battle; temporarily resurrects allied Dendroids and removes negative spells when resurrection is possible."
+	},
+	"mdtOakDryad" : {
+		"description" : "Oak Dryads are devoted guardians of ancient trees.\r\n\r\n{gold|Special Ability : Flying}\r\nIgnores intervening obstacles while moving.\r\n\r\n{gold|Special Ability : Attack reduction}\r\nReduces enemy attack by 20% when fighting this unit.\r\n\r\n{gold|Special Ability : Symbiosis}\r\nOne cast per battle; permanently resurrects allied Dendroids and removes negative spells when resurrection is possible."
+	},
+	"mdtDrakeGolem" : {
+		"description" : "Artificial draconic constructs withstand hostile magic.\r\n\r\n{gold|Special Ability : Non-living}\r\nNot a living creature.\r\n\r\n{gold|Special Ability : Magic resistance}\r\n20% chance to resist applicable hostile spells."
+	},
+	"mdtDragonGolem" : {
+		"description" : "Advanced draconic constructs excel at defensive combat.\r\n\r\n{gold|Special Ability : Non-living}\r\nNot a living creature.\r\n\r\n{gold|Special Ability : Magic resistance}\r\n40% chance to resist applicable hostile spells.\r\n\r\n{gold|Special Ability : First strike}\r\nRetaliates before an incoming melee blow when retaliation is possible."
+	},
+	"mdtSukkub" : {
+		"description" : "Succubi are mobile ranged troops useful in sieges.\r\n\r\n{gold|Special Ability : Flying and shooting}\r\nCan fly and attack at range.\r\n\r\n{gold|Special Ability : No melee penalty}\r\nDeals normal melee damage.\r\n\r\n{gold|Special Ability : Hell Spikes}\r\nVisual effect of ranged attacks; no extra damage."
+	},
+	"mdtLilim" : {
+		"description" : "Lilims are versatile flying shooters.\r\n\r\n{gold|Special Ability : Flying and shooting}\r\nCan fly and attack at range.\r\n\r\n{gold|Special Ability : No melee penalty}\r\nDeals normal melee damage.\r\n\r\n{gold|Special Ability : Ranged retaliation}\r\nCan retaliate against ranged attacks and prevents enemy ranged retaliation.\r\n\r\n{gold|Special Ability : Hell Spikes}\r\nVisual effect only; no extra damage."
+	},
+	"mdtWerewolf" : {
+		"description" : "Undead beasts that withstand close combat.\r\n\r\n{gold|Special Ability : Undead}\r\nUses undead rules.\r\n\r\n{gold|Special Ability : Melee resistance}\r\nTakes 20% less melee damage."
+	},
+	"mdtDireWerewolf" : {
+		"description" : "Dire Werewolves grow more dangerous as combat continues.\r\n\r\n{gold|Special Ability : Undead}\r\nUses undead rules.\r\n\r\n{gold|Special Ability : Melee resistance}\r\nTakes 20% less melee damage.\r\n\r\n{gold|Special Ability : Rage}\r\nGains 2 attack and defense at battle start and each subsequent round."
+	},
+	"mdtIllithid" : {
+		"description" : "Mind-controlling creatures can turn enemy troops against their allies.\r\n\r\n{gold|Special Ability : Hypnotize}\r\nThree casts per battle, basic mastery, three rounds; target eligibility depends on spell power and immunities."
+	},
+	"mdtAlhoon" : {
+		"description" : "Alhoons are powerful masters of mental domination.\r\n\r\n{gold|Special Ability : Hypnotize}\r\nFive casts per battle, basic mastery, three rounds; twice the creature spell power of Illithids."
+	},
+	"mdtCouatl" : {
+		"description" : "Winged serpents are mobile battlefield troops.\r\n\r\n{gold|Special Ability : Flying}\r\nIgnores intervening obstacles while moving."
+	},
+	"mdtQuetzalcouatl" : {
+		"description" : "Greater winged serpents resist unusual creature abilities.\r\n\r\n{gold|Special Ability : Flying}\r\nIgnores intervening obstacles while moving.\r\n\r\n{gold|Special Ability : Unbounded}\r\nImmune to configured ability-type spells, including many creature abilities; ordinary combat spells are not covered by this ability."
+	},
+	"mdtTrollHag" : {
+		"description" : "Troll Hags provide ranged support and recover from wounds.\r\n\r\n{gold|Special Ability : Shooter}\r\nAttacks at range.\r\n\r\n{gold|Special Ability : Regeneration}\r\nRestores up to 15 hit points per activation."
+	},
+	"mdtTrollWitch" : {
+		"description" : "Troll Witches combine missiles, regeneration and hindering magic.\r\n\r\n{gold|Special Ability : Shooter}\r\nAttacks at range without melee penalty.\r\n\r\n{gold|Special Ability : Regeneration}\r\nRestores up to 15 hit points per activation.\r\n\r\n{gold|Special Ability : Slow}\r\nCasts Slow after attacks with 100% chance, subject to immunity."
+	},
+	"mdtTriton" : {
+		"description" : "Aquatic warriors resist damaging water magic.\r\n\r\n{gold|Special Ability : Water damage immunity}\r\nTakes no damage from Water Magic spells; non-damaging effects are not excluded by this bonus."
+	},
+	"mdtAbyssalTriton" : {
+		"description" : "Abyssal Tritons use nets to immobilize enemies.\r\n\r\n{gold|Special Ability : Water damage immunity}\r\nTakes no damage from Water Magic spells.\r\n\r\n{gold|Special Ability : Trawl}\r\nOne cast per battle; prevents the target from moving for three rounds."
+	}
+}

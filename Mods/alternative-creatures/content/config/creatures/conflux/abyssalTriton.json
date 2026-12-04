@@ -7,7 +7,7 @@
 		"faction" : "conflux",
 		"level" : 3,
 		"cost" : {
-			"gold" : 230
+			"gold" : 275
 		},
 		"speed" : 8,
 		"hitPoints" : 25,
@@ -85,6 +85,8 @@
 			},
 			{
 				"bonus" : {
+					"icon" : "stackWindow/iconDamage",
+					"description" : "Damage (min/max)\nIncreases both minimum and maximum damage.",
 					"type" : "CREATURE_DAMAGE",
 					"subtype" : "creatureDamageBoth"
 				},
@@ -155,6 +157,8 @@
 			},
 			{
 				"bonus" : {
+					// TODO ICON: no verified standalone enchanted spell sprite; the optional Bonuses icons submod may supply it.
+					"description" : "Protection from Fire\nRenews Protection from Fire on the stack.",
 					"type" : "COMBAT_EVENT_TRIGGER",
 					"subtype" : "enchanted",
 					"addInfo" : {
@@ -176,6 +180,8 @@
 			},
 			{
 				"bonus" : {
+					// TODO ICON: no verified standalone enchanted spell sprite; the optional Bonuses icons submod may supply it.
+					"description" : "Bless\nRenews Bless on the stack.",
 					"type" : "COMBAT_EVENT_TRIGGER",
 					"subtype" : "enchanted",
 					"addInfo" : {

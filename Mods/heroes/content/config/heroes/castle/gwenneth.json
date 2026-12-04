@@ -3,10 +3,10 @@
 		"class" : "cleric",
 		"female" : true,
 		"images" : {
-			"specialtySmall" : "heroes/castle/gwenneth_spec-small.bmp",
-			"specialtyLarge" : "heroes/castle/gwenneth_spec-big.bmp",
-			"large" : "heroes/castle/gwenneth_portrait-big.bmp",
-			"small" : "heroes/castle/gwenneth_portrait-small.bmp"
+			"specialtySmall" : "heroes/castle/gwenneth_spec-small.png",
+			"specialtyLarge" : "heroes/castle/gwenneth_spec-big.png",
+			"large" : "heroes/castle/gwenneth_portrait-big.png",
+			"small" : "heroes/castle/gwenneth_portrait-small.png"
 		},
 		"army" : [
 			{
@@ -44,7 +44,6 @@
 						"spell" : "airShield"
 					},
 					"val" : 3,
-					//					"addInfo" : 1,
 					"limiters" : [
 						"SHOOTER_ONLY"
 					]
@@ -59,7 +58,7 @@
 			"biography" : "Gwenneth served Roland Ironfist during the Succession Wars as a Knight. When she arrived at Erathia in search for adventures, she discovered her new vocation. Now everyone knows Gwenneth as a great Cleric.",
 			"specialty" : {
 				"name" : "Air Shield",
-				"description" : "All ranged units have permament Air Shield.",
+				"description" : "All ranged units have permanent Air Shield.",
 				"tooltip" : "Passive Bonus: Air Shield"
 			}
 		}

@@ -1,0 +1,12 @@
+{
+	"tides-of-war.alternative-creatures:mdtQuetzalcouatl" : {
+		"abilities" : {
+			"unbounded_hota_supplementary_abilityOverload" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "hota.supplementary:abilityOverload",
+				"addInfo" : 0,
+				"hidden" : true
+			}
+		}
+	}
+}

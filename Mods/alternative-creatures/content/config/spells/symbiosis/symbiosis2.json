@@ -43,7 +43,7 @@
 				"cost" : 0,
 				//				"aiValue" : 20,
 				"power" : 10,
-				"description" : "{Symbiosis}\r\n\r\nAllows Dryads to ressurect Dendroids (permanent).",
+				"description" : "{Symbiosis}\n\nPermanently resurrects allied Dendroids and removes negative spell effects when resurrection is possible.",
 				"battleEffects" : {
 					"heal" : {
 						"type" : "core:heal",

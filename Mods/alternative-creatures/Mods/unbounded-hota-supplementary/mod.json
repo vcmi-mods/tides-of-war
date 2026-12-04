@@ -1,0 +1,13 @@
+{
+	"name" : "Unbounded – hota.supplementary",
+	"description" : "Ability-type spell immunities for Quetzalcouatl",
+	"modType" : "Compatibility",
+	"depends" : [
+		"hota.supplementary"
+	],
+	"creatures" : [
+		"config/unbounded.json"
+	],
+	"author" : "Tides of War compatibility contributors",
+	"version" : "1.0.71"
+}

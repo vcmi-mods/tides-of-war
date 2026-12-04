@@ -1,0 +1,24 @@
+{
+	"tides-of-war.alternative-creatures:mdtQuetzalcouatl" : {
+		"abilities" : {
+			"unbounded_hota_bulwark_bulwarkMoat" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "hota.bulwark:bulwarkMoat",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_hota_bulwark_bulwarkMoatTrigger" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "hota.bulwark:bulwarkMoatTrigger",
+				"addInfo" : 0,
+				"hidden" : true
+			},
+			"unbounded_hota_bulwark_yetiCure" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "hota.bulwark:yetiCure",
+				"addInfo" : 0,
+				"hidden" : true
+			}
+		}
+	}
+}

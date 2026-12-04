@@ -3,10 +3,10 @@
 		"class" : "wizard",
 		"female" : true,
 		"images" : {
-			"specialtySmall" : "heroes/tower/odetta_spec-small.bmp",
-			"specialtyLarge" : "heroes/tower/odetta_spec-big.bmp",
-			"large" : "heroes/tower/odetta_portrait-big.bmp",
-			"small" : "heroes/tower/odetta_portrait-small.bmp"
+			"specialtySmall" : "heroes/tower/odetta_spec-small.png",
+			"specialtyLarge" : "heroes/tower/odetta_spec-big.png",
+			"large" : "heroes/tower/odetta_portrait-big.png",
+			"small" : "heroes/tower/odetta_portrait-small.png"
 		},
 		"army" : [
 			{
@@ -36,7 +36,7 @@
 			}
 		],
 		"specialty" : {
-			"spellFixedAdditive" : "precision"
+			"spellScalingPercentage" : "precision"
 		},
 		"spellbook" : [
 			"mdtDivineArrows"

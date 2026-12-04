@@ -3,10 +3,10 @@
 		"class" : "alchemist",
 		"female" : false,
 		"images" : {
-			"specialtySmall" : "heroes/tower/verstan_spec-small.bmp",
-			"specialtyLarge" : "heroes/tower/verstan_spec-big.bmp",
-			"large" : "heroes/tower/verstan_portrait-big.bmp",
-			"small" : "heroes/tower/verstan_portrait-small.bmp"
+			"specialtySmall" : "heroes/tower/verstan_spec-small.png",
+			"specialtyLarge" : "heroes/tower/verstan_spec-big.png",
+			"large" : "heroes/tower/verstan_portrait-big.png",
+			"small" : "heroes/tower/verstan_portrait-small.png"
 		},
 		"army" : [
 			{
@@ -44,7 +44,8 @@
 					"limiters" : [
 						{
 							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "mdtDrakeGolem"
+							"creature" : "mdtDrakeGolem",
+							"includeUpgrades" : true
 						}
 					]
 				}

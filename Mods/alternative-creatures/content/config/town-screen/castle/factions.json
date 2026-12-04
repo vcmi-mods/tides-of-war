@@ -1,7 +1,7 @@
 {
 	"core:castle" : {
 		"town" : {
-			"hallBackground" : "town-screen/castle/CastleHallBg.BMP",
+			"hallBackground" : "town-screen/castle/CastleHallBg.png",
 			"buildingsIcons" : "town-screen/castle/ALTHALLCSTL",
 			"hallSlots" : [
 				[

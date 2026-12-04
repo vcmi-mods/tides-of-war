@@ -146,16 +146,16 @@
 					"type" : "ENEMY_DEFENCE_REDUCTION"
 				},
 				"values" : [
-					4,
-					8,
+					6,
 					12,
-					16,
-					20,
+					18,
 					24,
-					28,
-					32,
+					30,
 					36,
-					40
+					42,
+					48,
+					54,
+					60
 				]
 			},
 			{
@@ -172,8 +172,8 @@
 					false,
 					false,
 					false,
-					false,
-					false,
+					true,
+					true,
 					true
 				]
 			},

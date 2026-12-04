@@ -3,10 +3,10 @@
 		"class" : "deathknight",
 		"female" : false,
 		"images" : {
-			"specialtySmall" : "heroes/necropolis/yaverr_spec-small.bmp",
-			"specialtyLarge" : "heroes/necropolis/yaverr_spec-large.bmp",
-			"large" : "heroes/necropolis/yaverr_portrait-large.bmp",
-			"small" : "heroes/necropolis/yaverr_portrait-small.bmp"
+			"specialtySmall" : "heroes/necropolis/yaverr_spec-small.png",
+			"specialtyLarge" : "heroes/necropolis/yaverr_spec-large.png",
+			"large" : "heroes/necropolis/yaverr_portrait-large.png",
+			"small" : "heroes/necropolis/yaverr_portrait-small.png"
 		},
 		"army" : [
 			{

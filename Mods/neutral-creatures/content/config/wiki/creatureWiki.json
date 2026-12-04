@@ -1,0 +1,14 @@
+{
+	"mdtGhost" : {
+		"description" : "Restless spirits can swell their ranks during combat.\r\n\r\n{gold|Special Ability : Undead and flying}\r\nUses undead rules and flies.\r\n\r\n{gold|Special Ability : Soul Steal}\r\nRaises additional Ghosts through eligible kills; the additional creatures are temporary."
+	},
+	"mdtDemilich" : {
+		"description" : "Demiliches wield devastating supernatural power.\r\n\r\n{gold|Special Ability : Undead and flying}\r\nUses undead rules and flies.\r\n\r\n{gold|Special Ability : Destruction}\r\nA 10% chance to destroy 50% of an eligible target stack through its destruction ability."
+	},
+	"mdtMermaid" : {
+		"description" : "Mermaids are valuable companions on sea voyages.\r\n\r\n{gold|Special Ability : Whirlpool protection}\r\nProtects the hero's army against losses when travelling through whirlpools."
+	},
+	"mdtDreadSkipper" : {
+		"description" : "Undead sailors spread despair among their enemies.\r\n\r\n{gold|Special Ability : Undead}\r\nUses undead rules.\r\n\r\n{gold|Special Ability : Sorrow}\r\n20% chance to cast Sorrow before an attack, lasting five rounds when applicable."
+	}
+}

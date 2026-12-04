@@ -71,8 +71,8 @@
 						"bonus" : {
 							"reduceSpeed" : {
 								"type" : "STACKS_SPEED",
-								"val" : -100, //-100% speed?
-								"valueType" : "PERCENT_TO_BASE",
+								"val" : 0,
+								"valueType" : "AT_MOST",
 								"duration" : "N_TURNS",
 								"turns" : 3
 							}

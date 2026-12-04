@@ -6,10 +6,10 @@
 	"contact" : "http://www.forum.acidcave.net/topic.php?TID=1423",
 	"licenseName" : "Creative Commons Attribution-ShareAlike",
 	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
-	"version" : "1.0.8",
+	"version" : "1.0.10",
 	"downloadSize" : 28.4,
 	"compatibility" : {
-		"min" : "1.3.0"
+		"min" : "1.8.0"
 	},
 	"depends" : [
 		"tides-of-war.neutral-creatures"
@@ -32,5 +32,9 @@
 	"czech" : {
 		"name" : "Kouzla",
 		"description" : "Nové kouzla jako je aura moci, vzplanutí, vampírismus a další."
-	}
+	},
+	"scripts" : [
+		"config/spells/auraOfPower/scriptBindings.json",
+		"config/spells/intervention/scriptBindings.json"
+	]
 }

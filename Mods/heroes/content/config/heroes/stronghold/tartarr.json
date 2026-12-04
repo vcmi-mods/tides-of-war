@@ -3,10 +3,10 @@
 		"class" : "battlemage",
 		"female" : true,
 		"images" : {
-			"specialtySmall" : "heroes/stronghold/tartarr_spec-small.bmp",
-			"specialtyLarge" : "heroes/stronghold/tartarr_spec-large.bmp",
-			"large" : "heroes/stronghold/tartarr_portrait-large.bmp",
-			"small" : "heroes/stronghold/tartarr_portrait-small.bmp"
+			"specialtySmall" : "heroes/stronghold/tartarr_spec-small.png",
+			"specialtyLarge" : "heroes/stronghold/tartarr_spec-large.png",
+			"large" : "heroes/stronghold/tartarr_portrait-large.png",
+			"small" : "heroes/stronghold/tartarr_portrait-small.png"
 		},
 		"army" : [
 			{

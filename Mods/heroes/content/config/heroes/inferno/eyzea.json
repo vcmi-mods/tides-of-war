@@ -3,10 +3,10 @@
 		"class" : "demoniac",
 		"female" : true,
 		"images" : {
-			"specialtySmall" : "heroes/inferno/eyzea_spec-small.bmp",
-			"specialtyLarge" : "heroes/inferno/eyzea_spec-large.bmp",
-			"large" : "heroes/inferno/eyzea_portrait-large.bmp",
-			"small" : "heroes/inferno/eyzea_portrait-small.bmp"
+			"specialtySmall" : "heroes/inferno/eyzea_spec-small.png",
+			"specialtyLarge" : "heroes/inferno/eyzea_spec-large.png",
+			"large" : "heroes/inferno/eyzea_portrait-large.png",
+			"small" : "heroes/inferno/eyzea_portrait-small.png"
 		},
 		"army" : [
 			{
