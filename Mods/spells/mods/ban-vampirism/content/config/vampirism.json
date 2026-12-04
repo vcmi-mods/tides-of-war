@@ -1,5 +1,7 @@
 {
-	"new-old-spells-plus:vampirism" : {
-		"special" : true
+	"new-old-spells-plus:vampirism": {
+		"flags": {
+			"special": true
+		}
 	}
 }
