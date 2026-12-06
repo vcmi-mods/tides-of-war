@@ -58,7 +58,7 @@
 								"duration" : "N_TURNS"
 							},
 							"lifeDrain" : {
-								"type" : "COMBAT_EVENT_TRIGGER",
+								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "lifeDrain",
 								"val" : 20,
 								"duration" : "N_TURNS"

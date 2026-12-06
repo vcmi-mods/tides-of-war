@@ -132,7 +132,7 @@
 				"bonus" : {
 					// TODO ICON: no verified standalone enchanted spell sprite; the optional Bonuses icons submod may supply it.
 					"description" : "Prayer\nRenews Prayer on the stack.",
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "enchanted",
 					"addInfo" : {
 						"spell" : "prayer"
@@ -155,7 +155,7 @@
 				"bonus" : {
 					// TODO ICON: no verified standalone enchanted spell sprite; the optional Bonuses icons submod may supply it.
 					"description" : "Bless\nRenews Bless on the stack.",
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "enchanted",
 					"addInfo" : {
 						"spell" : "bless"

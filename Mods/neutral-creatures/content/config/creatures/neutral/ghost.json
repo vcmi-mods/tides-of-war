@@ -33,7 +33,7 @@
 				"type" : "FLYING"
 			},
 			"soulEater" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "soulSteal",
 				"val" : 1,
 				"addInfo" : {

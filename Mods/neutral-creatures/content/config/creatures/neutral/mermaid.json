@@ -172,7 +172,7 @@
 				"bonus" : {
 					// TODO ICON: no verified standalone enchanted spell sprite; the optional Bonuses icons submod may supply it.
 					"description" : "Fortune\nRenews Fortune on the stack.",
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "enchanted",
 					"addInfo" : {
 						"spell" : "fortune"

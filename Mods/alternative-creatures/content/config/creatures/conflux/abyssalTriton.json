@@ -159,7 +159,7 @@
 				"bonus" : {
 					// TODO ICON: no verified standalone enchanted spell sprite; the optional Bonuses icons submod may supply it.
 					"description" : "Protection from Fire\nRenews Protection from Fire on the stack.",
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "enchanted",
 					"addInfo" : {
 						"spell" : "protectFire"
@@ -182,7 +182,7 @@
 				"bonus" : {
 					// TODO ICON: no verified standalone enchanted spell sprite; the optional Bonuses icons submod may supply it.
 					"description" : "Bless\nRenews Bless on the stack.",
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "enchanted",
 					"addInfo" : {
 						"spell" : "bless"

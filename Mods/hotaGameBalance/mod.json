@@ -18,10 +18,10 @@
 		"name" : "Kompatybilność balansu bohaterów HotA",
 		"description" : "Dostosowuje pasujące specjalizacje bohaterów Tides of War do balansu HotA.",
 		"translations" : [
-			"translations/polish.json"
+			"translation/polish.json"
 		]
 	},
 	"translations" : [
-		"translations/english.json"
+		"translation/english.json"
 	]
 }

@@ -137,7 +137,7 @@
 			{
 				"bonus" : {
 					"description" : "Fortune\nRenews Fortune on the stack.",
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "enchanted",
 					"addInfo" : {
 						"spell" : "fortune"
