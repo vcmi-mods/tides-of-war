@@ -1,139 +1,130 @@
 {
-	"mdtAuraOfPower" : {
-		"type" : "combat",
-		"name" : "Aura of Power",
-		"school" : {
-			"air" : false,
-			"earth" : false,
-			"fire" : true,
-			"water" : false
+	"mdtAuraOfPower": {
+		"type": "combat",
+		"name": "Aura of Power",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": true,
+			"water": false
 		},
-		"targetType" : "NO_TARGET",
-		"level" : 3,
-		"power" : 10,
-		"defaultGainChance" : 5,
-		"gainChance" : {
-			"inferno" : 12,
-			"dungeon" : 8,
-			"tower" : 8,
-			"rampart" : 8,
-			"castle" : 2,
-			"stronghold" : 2
+		"targetType": "NO_TARGET",
+		"level": 3,
+		"power": 10,
+		"defaultGainChance": 5,
+		"gainChance": {
+			"inferno": 12,
+			"dungeon": 8,
+			"tower": 8,
+			"rampart": 8,
+			"castle": 2,
+			"stronghold": 2
 		},
-		"animation" : {
-			"hit" : [
+		"animation": {
+			"hit": [
 				"spells/auraOfPower/SP_AURA.def"
 			]
 		},
-		"flags" : {
-			"positive" : true
+		"flags": {
+			"positive": true
 		},
-		"sounds" : {
-			"cast" : "spells/auraOfPower/spell-auraofpower.wav"
+		"sounds": {
+			"cast": "spells/auraOfPower/spell-auraofpower.wav"
 		},
-		"graphics" : {
-			"iconBook" : "spells/auraOfPower/aop_iconBook.png",
-			"iconScroll" : "spells/auraOfPower/aop_iconScroll.png",
-			"iconScenarioBonus" : "spells/auraOfPower/aop_iconScenarioBonus.png",
-			"iconEffect" : "spells/auraOfPower/aop_iconEffect.png"
+		"graphics": {
+			"iconBook": "spells/auraOfPower/aop_iconBook.png",
+			"iconScroll": "spells/auraOfPower/aop_iconScroll.png",
+			"iconScenarioBonus": "spells/auraOfPower/aop_iconScenarioBonus.png",
+			"iconEffect": "spells/auraOfPower/aop_iconEffect.png"
 		},
-		"levels" : {
-			"base" : {
-				"power" : 10,
-				"range" : "X",
-				"targetModifier" : {
-					"smart" : true
+		"levels": {
+			"base": {
+				"power": 10,
+				"range": "X",
+				"targetModifier": {
+					"smart": true
 				},
-				"cost" : 12,
-				"description" : "{Aura of Power}\r\n\r\nIncreases power of all damage spells by 20% to the end of the battle.",
-				"battleEffects" : {
-					"spellsDamage" : {
-						"type" : "tides-of-war.spells:auraOfPower",
-						"cumulative" : false,
-						"bonus" : {
-							"fireDamage" : {
-								"type" : "SPELL_DAMAGE",
-								"subtype" : "fire",
-								"val" : 20,
-								"valueType" : "BASE_NUMBER",
-								"propagator" : "HERO",
-								"duration" : "ONE_BATTLE",
-								"stacking" : "tides-of-war.auraOfPower"
+				"cost": 12,
+				"description": "{Aura of Power}\r\n\r\nIncreases spell damage and the power of certain spells (including Hypnotize and Resurrection) by 20% until the end of the battle. Each cast adds to the previous effect.",
+				"battleEffects": {
+					"spellsDamage": {
+						"type": "tides-of-war.spells:auraOfPower",
+						"bonus": {
+							"fireDamage": {
+								"type": "SPELL_DAMAGE",
+								"subtype": "fire",
+								"val": 20,
+								"valueType": "BASE_NUMBER",
+								"duration": "ONE_BATTLE"
 							},
-							"airDamage" : {
-								"type" : "SPELL_DAMAGE",
-								"subtype" : "air",
-								"val" : 20,
-								"valueType" : "BASE_NUMBER",
-								"propagator" : "HERO",
-								"duration" : "ONE_BATTLE",
-								"stacking" : "tides-of-war.auraOfPower"
+							"airDamage": {
+								"type": "SPELL_DAMAGE",
+								"subtype": "air",
+								"val": 20,
+								"valueType": "BASE_NUMBER",
+								"duration": "ONE_BATTLE"
 							},
-							"earthDamage" : {
-								"type" : "SPELL_DAMAGE",
-								"subtype" : "earth",
-								"val" : 20,
-								"valueType" : "BASE_NUMBER",
-								"propagator" : "HERO",
-								"duration" : "ONE_BATTLE",
-								"stacking" : "tides-of-war.auraOfPower"
+							"earthDamage": {
+								"type": "SPELL_DAMAGE",
+								"subtype": "earth",
+								"val": 20,
+								"valueType": "BASE_NUMBER",
+								"duration": "ONE_BATTLE"
 							},
-							"waterDamage" : {
-								"type" : "SPELL_DAMAGE",
-								"subtype" : "water",
-								"val" : 20,
-								"valueType" : "BASE_NUMBER",
-								"propagator" : "HERO",
-								"duration" : "ONE_BATTLE",
-								"stacking" : "tides-of-war.auraOfPower"
+							"waterDamage": {
+								"type": "SPELL_DAMAGE",
+								"subtype": "water",
+								"val": 20,
+								"valueType": "BASE_NUMBER",
+								"duration": "ONE_BATTLE"
 							}
 						}
 					}
 				}
 			},
-			"none" : {
-				"cost" : 12
+			"none": {
+				"cost": 12
 			},
-			"basic" : {
-				"description" : "{Basic Aura of Power}\r\n\r\nIncreases power of all damage spells by 20% to the end of the battle."
+			"basic": {
+				"description": "{Basic Aura of Power}\r\n\r\nIncreases spell damage and the power of certain spells (including Hypnotize and Resurrection) by 20% until the end of the battle. Each cast adds to the previous effect."
 			},
-			"advanced" : {
-				"description" : "{Advanced Aura of Power}\r\n\r\nIncreases power of all damage spells by 35% to the end of the battle.",
-				"battleEffects" : {
-					"spellsDamage" : {
-						"bonus" : {
-							"fireDamage" : {
-								"val" : 35
+			"advanced": {
+				"description": "{Advanced Aura of Power}\r\n\r\nIncreases spell damage and the power of certain spells (including Hypnotize and Resurrection) by 35% until the end of the battle. Each cast adds to the previous effect.",
+				"battleEffects": {
+					"spellsDamage": {
+						"bonus": {
+							"fireDamage": {
+								"val": 35
 							},
-							"airDamage" : {
-								"val" : 35
+							"airDamage": {
+								"val": 35
 							},
-							"earthDamage" : {
-								"val" : 35
+							"earthDamage": {
+								"val": 35
 							},
-							"waterDamage" : {
-								"val" : 35
+							"waterDamage": {
+								"val": 35
 							}
 						}
 					}
 				}
 			},
-			"expert" : {
-				"description" : "{Expert Aura of Power}\r\n\r\nIncreases power of all damage spells by 50% to the end of the battle.",
-				"battleEffects" : {
-					"spellsDamage" : {
-						"bonus" : {
-							"fireDamage" : {
-								"val" : 50
+			"expert": {
+				"description": "{Expert Aura of Power}\r\n\r\nIncreases spell damage and the power of certain spells (including Hypnotize and Resurrection) by 50% until the end of the battle. Each cast adds to the previous effect.",
+				"battleEffects": {
+					"spellsDamage": {
+						"bonus": {
+							"fireDamage": {
+								"val": 50
 							},
-							"airDamage" : {
-								"val" : 50
+							"airDamage": {
+								"val": 50
 							},
-							"earthDamage" : {
-								"val" : 50
+							"earthDamage": {
+								"val": 50
 							},
-							"waterDamage" : {
-								"val" : 50
+							"waterDamage": {
+								"val": 50
 							}
 						}
 					}
