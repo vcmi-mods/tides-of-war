@@ -122,7 +122,7 @@
 			{
 				"bonus" : {
 					"type" : "FEARFUL",
-					"valueType" : "INDEPENDENT_MIN",
+					"valueType" : "AT_MOST",
 					"val" : 0
 				},
 				"values" : [
