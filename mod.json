@@ -5,12 +5,15 @@
 	"contact" : "http://www.forum.acidcave.net/topic.php?TID=1423",
 	"licenseName" : "Creative Commons Attribution-ShareAlike",
 	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
-	"version" : "1.0.51",
+	"version" : "1.0.52",
 	"downloadSize" : 28.4,
 	"compatibility" : {
 		"min" : "1.8.0"
 	},
 	"changelog" : {
+		"1.0.52" : [
+			"Continued migration to VCMI 1.8."
+		],
 		"1.0.51" : [
 			"Paladin undead destroy spell can hurt also demons (now it's possible to implement initial feature).",
 			"Stack Experience alternatives, spell and hero specialty corrections",

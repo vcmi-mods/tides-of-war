@@ -492,5 +492,22 @@
 	"mod.tow-main-menu.name" : "ToW Menu",
 	"mod.tow-main-menu.description" : "Tides of War - Menu Replacement",
 	"mod.transformationaltar.name" : "ToW Transformation Altar",
-	"mod.transformationaltar.description" : "Adds an object that allows to convert the alternatives into classic creatures and vice versa."
+	"mod.transformationaltar.description" : "Adds an object that allows to convert the alternatives into classic creatures and vice versa.",
+	"creatures.tides-of-war.alternative-creatures.mdtAbyssalTriton.bonus.stackExperience2" : "Damage (min/max)\nIncreases both minimum and maximum damage.",
+	"creatures.tides-of-war.alternative-creatures.mdtAbyssalTriton.bonus.stackExperience6" : "Protection from Fire\nRenews Protection from Fire on the stack.",
+	"creatures.tides-of-war.alternative-creatures.mdtAbyssalTriton.bonus.stackExperience7" : "Bless\nRenews Bless on the stack.",
+	"creatures.tides-of-war.alternative-creatures.mdtAlhoon.bonus.stackExperience6" : "Fearless\nChance of losing a turn to fear is capped at zero.",
+	"creatures.tides-of-war.alternative-creatures.mdtDragonGolem.bonus.stackExperience2" : "Damage (min/max)\nIncreases both minimum and maximum damage.",
+	"creatures.tides-of-war.alternative-creatures.mdtDrakeGolem.bonus.stackExperience2" : "Damage (min/max)\nIncreases both minimum and maximum damage.",
+	"creatures.tides-of-war.alternative-creatures.mdtIllithid.bonus.stackExperience6" : "Fearless\nChance of losing a turn to fear is capped at zero.",
+	"creatures.tides-of-war.alternative-creatures.mdtPaladin.bonus.stackExperience2" : "Damage (min/max)\nIncreases both minimum and maximum damage.",
+	"creatures.tides-of-war.alternative-creatures.mdtPaladin.bonus.stackExperience4" : "Prayer\nRenews Prayer on the stack.",
+	"creatures.tides-of-war.alternative-creatures.mdtPaladin.bonus.stackExperience5" : "Bless\nRenews Bless on the stack.",
+	"creatures.tides-of-war.alternative-creatures.mdtPaladin.bonus.stackExperience6" : "Fearless\nChance of losing a turn to fear is capped at zero.",
+	"creatures.tides-of-war.alternative-creatures.mdtQuetzalcouatl.bonus.stackExperience6" : "Spell level immunity\nImmune to spells up to the indicated level.",
+	"creatures.tides-of-war.alternative-creatures.mdtTemplar.bonus.stackExperience2" : "Damage (min/max)\nIncreases both minimum and maximum damage.",
+	"creatures.tides-of-war.alternative-creatures.mdtTemplar.bonus.stackExperience4" : "Prayer\nRenews Prayer on the stack.",
+	"creatures.tides-of-war.alternative-creatures.mdtTemplar.bonus.stackExperience5" : "Fearless\nChance of losing a turn to fear is capped at zero.",
+	"creatures.tides-of-war.alternative-creatures.mdtTriton.bonus.stackExperience2" : "Damage (min/max)\nIncreases both minimum and maximum damage.",
+	"creatures.tides-of-war.alternative-creatures.mdtTriton.bonus.stackExperience5" : "Protection from Fire\nRenews Protection from Fire on the stack."
 }
