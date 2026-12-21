@@ -3,6 +3,7 @@
 
 import json
 import sys
+import urllib.error
 import urllib.request
 import zipfile
 import tempfile
@@ -57,7 +58,17 @@ def download_and_install(dep_id: str, download_url: str, install_dir: Path) -> N
     print(f"  {dep_id}: downloading from {download_url}")
     with tempfile.TemporaryDirectory() as tmp_dir:
         tmp_zip = Path(tmp_dir) / f"{dep_id}.zip"
-        urllib.request.urlretrieve(download_url, str(tmp_zip))
+        try:
+            urllib.request.urlretrieve(download_url, str(tmp_zip))
+        except urllib.error.HTTPError as error:
+            if error.code != 404 or dep_id != "refugee-town" or download_url != (
+                "https://github.com/vcmi-mods/refugee-town/releases/download/1.8/"
+                "refugee-town-vcmi-1.8.zip"
+            ):
+                raise
+            source = "https://github.com/vcmi-mods/refugee-town/archive/refs/heads/vcmi-1.8.zip"
+            print(f"  {dep_id}: release ZIP missing, downloading {source}")
+            urllib.request.urlretrieve(source, str(tmp_zip))
 
         extract_dir = Path(tmp_dir) / "extracted"
         extract_dir.mkdir()
